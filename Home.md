@@ -37,3 +37,7 @@
 34. Jag som admin vill kunna se fraktstatus så att jag kan informera kunden vid ev. problem.
 35. Jag som admin vill kunna se betalstatus så att jag kan hjälpa ev. problem.
 36. Jag som admin vill kunna redigera ordrar vid ev. problem så att jag kan hjälpa kunden.
+37. Jag som admin vill kunna se äldre ordrar först så att jag vet vilka jag ska packa först.
+38. Jag som admin vill kunna filtrera express ordrar så att jag vet vilka jag ska packa först.
+39. Jag som kund vill kunna betygsätta produkterna så att jag kan informera andra kunder.
+40. Jag som kund vill kunna betala extra för express leverans så att jag kan få min produkt tidigare.
